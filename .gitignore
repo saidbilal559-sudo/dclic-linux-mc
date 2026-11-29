@@ -1,0 +1,6 @@
+
+# Contenu du fichier .gitignore :
+*.log
+*.tmp
+.env
+.DS_Store
